@@ -1,0 +1,407 @@
+ 
+@media (max-width: 1100px) {
+    .container {
+        width: min(100% - 48px, 1000px);
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .hero-title {
+        font-size: clamp(42px, 6vw, 68px);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .impact-layout,
+    .aral-layout {
+        gap: 30px;
+    }
+
+    .rank-layout {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 800px) {
+    .container {
+        width: min(100% - 36px, 700px);
+    }
+
+    .site-header {
+        padding: 14px 0;
+    }
+
+    .header-inner {
+        position: relative;
+    }
+
+    #mobile-menu-button {
+        display: flex;
+    }
+
+    #main-nav {
+        position: absolute;
+        top: calc(100% + 15px);
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+        padding: 14px;
+        background: #10271B;
+        border: 1px solid rgba(181,184,138,.16);
+        border-radius: 18px;
+        box-shadow: 0 18px 45px rgba(0,0,0,.35);
+        z-index: 100;
+    }
+
+    #main-nav.active {
+        display: flex;
+        animation: fadeUp .25s ease both;
+    }
+
+    #main-nav a {
+        display: block;
+        padding: 12px 14px;
+        border-radius: 10px;
+    }
+
+    #main-nav a:hover {
+        background: rgba(145,169,138,.1);
+    }
+
+    .header-actions {
+        gap: 10px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-top: 70px;
+    }
+
+    .hero-content {
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 380px;
+    }
+
+    .hero-earth {
+        width: min(75vw, 340px);
+    }
+
+    .impact-layout,
+    .aral-layout,
+    .rank-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .impact-visual {
+        min-height: 250px;
+    }
+
+    .aral-image-container {
+        min-height: 300px;
+    }
+
+    .learn-grid {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+
+    .arena-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .donation-card {
+        padding: 28px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .container {
+        width: calc(100% - 30px);
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 28px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .section-description {
+        font-size: 14px;
+    }
+
+    .logo {
+        gap: 7px;
+    }
+
+    .logo-text {
+        font-size: 17px;
+    }
+
+    .logo-icon {
+        font-size: 23px;
+    }
+
+    .profile-button {
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding-top: 55px;
+    }
+
+    .hero-title {
+        font-size: clamp(38px,11vw,54px);
+        line-height: 1.08;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons button,
+    .hero-buttons a {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 310px;
+    }
+
+    .hero-earth {
+        width: min(78vw,280px);
+    }
+
+    .hero-card {
+        padding: 10px 13px;
+        font-size: 11px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 17px 12px;
+    }
+
+    .stat-number {
+        font-size: 25px;
+    }
+
+    .stat-label {
+        font-size: 11px;
+    }
+
+    .impact-options {
+        grid-template-columns: 1fr;
+    }
+
+    .impact-navigation {
+        gap: 10px;
+    }
+
+    .impact-navigation button {
+        flex: 1;
+        min-height: 46px;
+    }
+
+    .quest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quest-card {
+        padding: 19px;
+    }
+
+    .aral-image-container {
+        min-height: 230px;
+    }
+
+    .aral-year-selector {
+        gap: 7px;
+        flex-wrap: wrap;
+    }
+
+    .aral-year-selector button {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+
+    .learn-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .learn-category {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .learn-category button {
+        flex: 1 1 42%;
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .learn-question {
+        padding: 18px;
+    }
+
+    .learn-options {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .learn-option {
+        min-height: 48px;
+        padding: 13px;
+        font-size: 13px;
+    }
+
+    .rank-card {
+        padding: 20px;
+    }
+
+    .achievement-list {
+        grid-template-columns: 1fr;
+    }
+
+    .donation-card {
+        padding: 22px 17px;
+    }
+
+    .donation-number {
+        font-size: 15px;
+        letter-spacing: 1px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .modal-content {
+        width: calc(100% - 24px);
+        max-height: 88vh;
+        padding: 20px;
+        overflow-y: auto;
+    }
+
+    .game-modal-content {
+        width: calc(100% - 16px);
+        padding: 12px;
+    }
+
+    #storm-canvas {
+        width: 100%;
+        height: auto;
+    }
+
+    .game-controls {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .game-controls button {
+        min-width: 68px;
+        min-height: 60px;
+        border-radius: 18px;
+        font-size: 19px;
+        touch-action: manipulation;
+        box-shadow: 0 6px 18px rgba(0,0,0,.25);
+    }
+
+    .game-controls button:active {
+        transform: scale(.9);
+    }
+
+    .toast {
+        left: 15px;
+        right: 15px;
+        bottom: 15px;
+        max-width: none;
+    }
+}
+
+@media (max-width: 360px) {
+    .logo-text {
+        font-size: 14px;
+    }
+
+    .profile-button {
+        font-size: 10px;
+        padding: 8px;
+    }
+
+    .hero-title {
+        font-size: 36px;
+    }
+
+    .stat-card {
+        padding: 14px 9px;
+    }
+
+    .stat-number {
+        font-size: 22px;
+    }
+
+    .game-controls {
+        gap: 9px;
+    }
+
+    .game-controls button {
+        min-width: 60px;
+        min-height: 55px;
+    }
+}
+
+@media (hover: none) {
+    .quest-card:hover,
+    .impact-result:hover,
+    .aral-fact-card:hover,
+    .learn-question:hover,
+    .achievement-item:hover,
+    .arena-mission:hover {
+        transform: none;
+        box-shadow: none;
+    }
+}

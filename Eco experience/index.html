@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#06120c">
+
+    <title>ECO TARG‘IBOT | Tabiat uchun kurash</title>
+    <meta name="description" content="Ekologiya, Orol dengizi, interaktiv darslar va ekologik loyihalar.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/components.css">
+    <link rel="stylesheet" href="CSS/animations.css">
+    <link rel="stylesheet" href="CSS/responsive.css">
+    <link rel="stylesheet" href="CSS/forest.css">
+</head>
+
+<body>
+
+    <div class="ambient-background">
+        <div class="ambient-glow glow-one"></div>
+        <div class="ambient-glow glow-two"></div>
+        <div class="ambient-grid"></div>
+    </div>
+
+    <canvas id="bg"></canvas>
+
+    <header class="site-header">
+
+        <a href="#home" class="brand">
+            <span class="brand-icon">✳</span>
+            <span class="brand-name">ECO<span>TARG‘IBOT</span></span>
+        </a>
+
+        <nav class="main-nav" id="main-nav">
+            <a href="#home" class="nav-link active">Bosh sahifa</a>
+            <a href="#impact" class="nav-link">Eco Impact</a>
+            <a href="#quests" class="nav-link">Vazifalar</a>
+            <a href="#aral" class="nav-link">Orol dengizi</a>
+            <a href="#eco-machine" class="nav-link">Eco Machine</a>
+            <a href="#learn" class="nav-link">Ta'lim</a>
+            <a href="#arena" class="nav-link">Eco Arena</a>
+            <a href="#forest-studio" class="nav-link">Forest Studio</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="profile-button" id="profile-button" type="button">
+                <span class="profile-avatar">✦</span>
+                <span id="header-username">Mehmon</span>
+            </button>
+
+            <button class="mobile-menu-button" id="mobile-menu-button"
+                type="button" aria-label="Menyuni ochish">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="hero-section" id="home">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    <span class="live-dot"></span>
+                    EKOLOGIK TA'LIM VA HARAKAT
+                </div>
+
+                <h1>
+                    Tabiat uchun <span>kurash.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Ekologik muammolarni o‘rganing, bilimlaringizni sinang
+                    va atrof-muhitga foydali odatlarni shakllantiring.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#impact" class="button button-primary">
+                        Eco Impact <span>↗</span>
+                    </a>
+
+                    <a href="#aral" class="button button-secondary">
+                        Orol dengizini o‘rganish
+                    </a>
+                </div>
+
+                <div class="hero-trust">
+                    <div class="trust-avatars">
+                        <span>🌱</span>
+                        <span>🌍</span>
+                        <span>♻</span>
+                    </div>
+                    <span>Bilim. Mas'uliyat. Harakat.</span>
+                </div>
+
+            </div>
+
+            <div class="earth-container">
+
+                <div class="earth-orbit orbit-one"></div>
+                <div class="earth-orbit orbit-two"></div>
+
+                <div class="earth-glow"></div>
+
+                <div class="earth-wrapper">
+                    <canvas id="globe" width="700" height="700"
+                        aria-label="Yer sayyorasi animatsiyasi"></canvas>
+                    <div class="earth-atmosphere"></div>
+                </div>
+
+                <div class="earth-floating-card earth-card-top">
+                    <span class="floating-icon">🌿</span>
+                    <div>
+                        <strong>BIZNING SAYYORAMIZ</strong>
+                        <small>Yer — yagona uyimiz</small>
+                    </div>
+                </div>
+
+                <div class="earth-floating-card earth-card-bottom">
+                    <span class="floating-icon">✳</span>
+                    <div>
+                        <strong>EKOLOGIK HARAKAT</strong>
+                        <small>O‘zgarish o‘zimizdan boshlanadi</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="stats-section">
+
+            <div class="stat-card">
+                <span class="stat-icon">🌍</span>
+                <div>
+                    <strong id="stat-explorers">0</strong>
+                    <span>Ishtirokchilar</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">🌱</span>
+                <div>
+                    <strong id="stat-quests">0</strong>
+                    <span>Bajarilgan vazifalar</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">📚</span>
+                <div>
+                    <strong id="stat-lessons">0</strong>
+                    <span>O‘tilgan mashg‘ulotlar</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">🏆</span>
+                <div>
+                    <strong id="stat-xp">0</strong>
+                    <span>Eco XP</span>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="content-section impact-section" id="impact">
+
+            <div class="section-heading">
+                <span class="section-eyebrow">ECO IMPACT</span>
+                <h2>Ekologik odatlaringizni baholang</h2>
+                <p>
+                    Kundalik hayotingizdagi odatlar atrof-muhitga
+                    qanday ta'sir qilishini bilib oling.
+                </p>
+            </div>
+
+            <div class="impact-card">
+
+                <div class="impact-card-content">
+                    <div class="impact-icon">🌎</div>
+                    <span class="impact-small-label">SHAXSIY TAHLIL</span>
+
+                    <h3>Ekologik odatlaringiz qanday?</h3>
+
+                    <p>
+                        Qisqa savollarga javob bering.
+                        Natijada odatlaringiz bo‘yicha baholash
+                        va tavsiyalar olasiz.
+                    </p>
+
+                    <button class="button button-primary"
+                        id="start-impact" type="button">
+                        Testni boshlash <span>→</span>
+                    </button>
+                </div>
+
+                <div class="impact-visual">
+                    <div class="impact-circle"><span>?</span></div>
+                    <span class="impact-orbit orbit-a"></span>
+                    <span class="impact-orbit orbit-b"></span>
+                </div>
+
+            </div>
+
+            <div class="impact-result" id="impact-result" hidden></div>
+
+        </section>
+
+        <section class="content-section" id="quests">
+
+            <div class="section-heading">
+                <span class="section-eyebrow">ECO QUEST</span>
+                <h2>Ekologik vazifalar</h2>
+                <p>
+                    Vazifalarni bajaring, ball to‘plang va
+                    yangi yutuqlarni oching.
+                </p>
+            </div>
+
+            <div class="quest-overview">
+
+                <div class="quest-progress-card">
+                    <div class="quest-progress-heading">
+                        <span>BUGUNGI NATIJA</span>
+                        <strong id="quest-progress-text">0 / 0</strong>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill" id="quest-progress-bar"></div>
+                    </div>
+
+                    <p id="quest-progress-message">
+                        Bugungi vazifalarni boshlang.
+                    </p>
+                </div>
+
+                <div class="quest-streak-card">
+                    <span>🔥</span>
+                    <div>
+                        <strong id="quest-streak">0 kun</strong>
+                        <small>Ketma-ket faollik</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="quest-grid" id="quest-list"></div>
+
+            <button class="button button-secondary"
+                id="show-all-quests" type="button">
+                Barcha vazifalar →
+            </button>
+
+        </section>
+
+        <section class="content-section aral-section" id="aral">
+
+            <div class="section-heading">
+                <span class="section-eyebrow">EKOLOGIK MUAMMOLAR</span>
+                <h2>Orol dengizi</h2>
+                <p>
+                    Orol dengizining qisqarish tarixini haqiqiy
+                    sun'iy yo‘ldosh tasvirlari orqali kuzating.
+                </p>
+            </div>
+
+            <div class="aral-feature">
+
+                <div class="aral-image-container">
+                    <img id="aral-main-image"
+                        src="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a002100/a002117/aral-date-2000.jpg"
+                        alt="Orol dengizining 2000-yildagi NASA sun'iy yo‘ldosh tasviri"
+                        loading="lazy">
+
+                    <span class="image-source-label" id="aral-image-source">
+                        NASA SATELLITE IMAGE
+                    </span>
+                </div>
+
+                <div class="aral-information">
+
+                    <span class="aral-date" id="aral-year">2000</span>
+
+                    <h3 id="aral-image-title">Orol dengizidagi o‘zgarishlar</h3>
+
+                    <p id="aral-image-description">
+                        Turli yillardagi tasvirlarni taqqoslang.
+                    </p>
+
+                    <div class="aral-year-selector" id="aral-year-selector">
+                        <button type="button" data-year="1964">1964</button>
+                        <button type="button" data-year="1973">1973</button>
+                        <button type="button" data-year="1987">1987</button>
+                        <button type="button" data-year="2000" class="active">2000</button>
+                        <button type="button" data-year="2011">2011</button>
+                        <button type="button" data-year="2025">2025</button>
+                    </div>
+
+                    <a href="https://science.nasa.gov/svs/dramatic-evaporation-of-the-aral-sea-with-dates/"
+                        target="_blank" rel="noopener noreferrer"
+                        class="text-link">
+                        NASA manbasi ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="aral-facts" id="aral-facts"></div>
+
+        </section>
+
+        <section class="content-section machine-section" id="eco-machine">
+
+            <div class="section-heading">
+                <span class="section-eyebrow">EKOLOGIK TEXNOLOGIYA</span>
+                <h2>Eco Machine</h2>
+                <p>
+                    Orolbo‘yi hududida havo namligidan suv olish,
+                    uni filtrlash va qayta foydalanishga yo‘naltirilgan loyiha.
+                </p>
+            </div>
+
+            <div class="machine-main-card">
+
+                <div class="machine-visual">
+
+                    <div class="machine-visual-label">
+                        <span class="live-dot"></span>
+                        LOYIHA MODELI
+                    </div>
+
+                    <svg class="machine-illustration"
+                        viewBox="0 0 760 520"
+                        role="img"
+                        aria-label="Quyosh energiyasida ishlaydigan Eco Machine qurilmasi tasviri">
+
+                        <defs>
+                            <linearGradient id="machineBody" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#294B36"/>
+                                <stop offset="100%" stop-color="#10271B"/>
+                            </linearGradient>
+
+                            <linearGradient id="machineWater" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#9BD8C3"/>
+                                <stop offset="100%" stop-color="#4D9D8B"/>
+                            </linearGradient>
+
+                            <linearGradient id="machineSolar" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#829C83"/>
+                                <stop offset="100%" stop-color="#344E42"/>
+                            </linearGradient>
+                        </defs>
+
+                        <ellipse cx="380" cy="455" rx="300" ry="25"
+                            fill="#000000" opacity=".22"/>
+
+                        <g transform="translate(105 65)">
+                            <path d="M0 0 L190 0 L215 100 L25 100 Z"
+                                fill="url(#machineSolar)"
+                                stroke="#B5B88A"
+                                stroke-width="3"/>
+
+                            <path d="M48 0 L73 100 M95 0 L120 100 M142 0 L167 100"
+                                stroke="#B5B88A"
+                                stroke-width="2"
+                                opacity=".8"/>
+
+                            <path d="M12 35 L199 35 M20 68 L207 68"
+                                stroke="#B5B88A"
+                                stroke-width="2"
+                                opacity=".8"/>
+
+                            <path d="M105 100 L105 140"
+                                stroke="#B5B88A"
+                                stroke-width="6"/>
+
+                            <text x="100" y="-18" fill="#E8E8D8"
+                                font-size="17" text-anchor="middle">
+                                QUYOSH PANELI
+                            </text>
+                        </g>
+
+                        <g transform="translate(325 140)">
+                            <rect x="0" y="0" width="270" height="245"
+                                rx="28"
+                                fill="url(#machineBody)"
+                                stroke="#B5B88A"
+                                stroke-width="3"/>
+
+                            <rect x="24" y="25" width="222" height="55"
+                                rx="12"
+                                fill="#06120C"
+                                stroke="#78945A"
+                                stroke-width="2"/>
+
+                            <text x="135" y="59"
+                                fill="#E8E8D8"
+                                font-size="22"
+                                font-weight="700"
+                                text-anchor="middle">
+                                ECO MACHINE
+                            </text>
+
+                            <circle cx="135" cy="145" r="43"
+                                fill="#193B2B"
+                                stroke="#91A98A"
+                                stroke-width="3"/>
+
+                            <path d="M135 112 C110 135 112 154 135 170 C158 154 160 135 135 112"
+                                fill="url(#machineWater)"/>
+
+                            <path d="M135 170 L135 190"
+                                stroke="#91A98A"
+                                stroke-width="4"/>
+
+                            <rect x="45" y="200" width="180" height="20"
+                                rx="8"
+                                fill="#78945A"/>
+
+                            <circle cx="50" cy="52" r="5" fill="#B5B88A"/>
+                            <circle cx="68" cy="52" r="5" fill="#91A98A"/>
+                            <circle cx="86" cy="52" r="5" fill="#78945A"/>
+                        </g>
+
+                        <g transform="translate(35 260)">
+                            <path d="M0 55 Q35 0 70 55 T140 55"
+                                fill="none"
+                                stroke="#91A98A"
+                                stroke-width="5"
+                                stroke-linecap="round"/>
+
+                            <path d="M10 90 Q45 35 80 90 T150 90"
+                                fill="none"
+                                stroke="#91A98A"
+                                stroke-width="4"
+                                stroke-linecap="round"
+                                opacity=".65"/>
+
+                            <text x="70" y="125"
+                                fill="#E8E8D8"
+                                font-size="16"
+                                text-anchor="middle">
+                                NAM HAVO
+                            </text>
+                        </g>
+
+                        <path d="M180 310 C230 310 255 290 325 290"
+                            fill="none"
+                            stroke="#91A98A"
+                            stroke-width="5"
+                            stroke-dasharray="10 9"/>
+
+                        <g transform="translate(620 310)">
+                            <path d="M0 0 L0 75 Q45 100 90 75 L90 0"
+                                fill="none"
+                                stroke="#91A98A"
+                                stroke-width="4"/>
+
+                            <path d="M5 45 Q45 30 85 45 L85 75 Q45 100 5 75 Z"
+                                fill="url(#machineWater)"
+                                opacity=".9"/>
+
+                            <text x="45" y="120"
+                                fill="#E8E8D8"
+                                font-size="16"
+                                text-anchor="middle">
+                                TOZA SUV
+                            </text>
+                        </g>
+
+                        <path d="M595 300 L650 300"
+                            stroke="#91A98A"
+                            stroke-width="5"
+                            stroke-dasharray="8 7"/>
+
+                        <g transform="translate(640 80)">
+                            <circle cx="35" cy="35" r="29"
+                                fill="#B5B88A"
+                                opacity=".15"/>
+
+                            <path d="M35 8 C20 28 20 40 35 52 C50 40 50 28 35 8"
+                                fill="#B5B88A"/>
+
+                            <text x="35" y="85"
+                                fill="#E8E8D8"
+                                font-size="14"
+                                text-anchor="middle">
+                                TOZA HАVO
+                            </text>
+                        </g>
+
+                    </svg>
+
+                    <div class="machine-visual-caption">
+                        <span>01 — Havo qabul qilish</span>
+                        <span>02 — Suvni yig‘ish va filtrlash</span>
+                    </div>
+
+                </div>
+
+                <div class="machine-description">
+
+                    <span class="section-eyebrow">LOYIHA HAQIDA</span>
+
+                    <h3>Havodan suv olish texnologiyasi</h3>
+
+                    <p>
+                        Eco Machine loyihasi Orol dengizi atrofiga
+                        o‘rnatish uchun mo‘ljallangan ekologik qurilma modelidir.
+                        Uning asosiy vazifasi havodagi namlikdan suv olish,
+                        suvni tozalash va undan foydali maqsadlarda foydalanishdir.
+                    </p>
+
+                    <p>
+                        Qurilma quyosh panellari orqali energiya oladi.
+                        Yig‘ilgan suv maxsus filtrlash bosqichlaridan o‘tadi.
+                        Tuzli qoldiq alohida yig‘iladi, tozalangan suv esa
+                        foydalanish uchun saqlanadi.
+                    </p>
+
+                    <div class="machine-features">
+
+                        <div class="machine-feature">
+                            <span>☀️</span>
+                            <div>
+                                <strong>Quyosh energiyasi</strong>
+                                <small>Qurilmani elektr energiyasi bilan ta'minlash.</small>
+                            </div>
+                        </div>
+
+                        <div class="machine-feature">
+                            <span>💧</span>
+                            <div>
+                                <strong>Namlikni yig‘ish</strong>
+                                <small>Havodagi namlikni kondensatsiya orqali suvga aylantirish.</small>
+                            </div>
+                        </div>
+
+                        <div class="machine-feature">
+                            <span>⚗️</span>
+                            <div>
+                                <strong>Filtrlash</strong>
+                                <small>Suvni maxsus filtrlardan o‘tkazish va tuzli qoldiqni ajratish.</small>
+                            </div>
+                        </div>
+
+                        <div class="machine-feature">
+                            <span>🌱</span>
+                            <div>
+                                <strong>Qayta foydalanish</strong>
+                                <small>Tozalangan suvni tegishli tekshiruvlardan so‘ng foydalanishga yo‘naltirish.</small>
+                            </div>
+                        </div>
+
+                        <div class="machine-feature">
+                            <span>🌬️</span>
+                            <div>
+                                <strong>Havo oqimi</strong>
+                                <small>Qurilma ishlashi davomida havo oqimini boshqarish.</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="machine-process">
+
+                <div class="section-heading">
+                    <span class="section-eyebrow">ISHLASH TARTIBI</span>
+                    <h3>Qurilma qanday ishlaydi?</h3>
+                </div>
+
+                <div class="machine-process-grid">
+
+                    <div class="machine-process-card">
+                        <span class="machine-step-number">01</span>
+                        <span class="machine-step-icon">🌫️</span>
+                        <h4>Havoni qabul qilish</h4>
+                        <p>Qurilma atrofdagi nam havoni ichki tizimga yo‘naltiradi.</p>
+                    </div>
+
+                    <div class="machine-process-card">
+                        <span class="machine-step-number">02</span>
+                        <span class="machine-step-icon">💧</span>
+                        <h4>Kondensatsiya</h4>
+                        <p>Havodagi suv bug‘i sovitish orqali suyuq holatga o‘tadi.</p>
+                    </div>
+
+                    <div class="machine-process-card">
+                        <span class="machine-step-number">03</span>
+                        <span class="machine-step-icon">⚗️</span>
+                        <h4>Tozalash</h4>
+                        <p>Yig‘ilgan suv filtrlash va zarur tozalash bosqichlaridan o‘tadi.</p>
+                    </div>
+
+                    <div class="machine-process-card">
+                        <span class="machine-step-number">04</span>
+                        <span class="machine-step-icon">🌱</span>
+                        <h4>Saqlash va foydalanish</h4>
+                        <p>Tozalangan suv saqlanadi, tuzli qoldiq alohida yig‘iladi.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="machine-note">
+                <span>ⓘ</span>
+                <p>
+                    Muhim: havodagi namlikni kondensatsiya qilishning o‘zi
+                    tuzni ajratmaydi. Tuzni ajratish uchun alohida filtrlash
+                    yoki tuzsizlantirish tizimi talab qilinadi. Suvni ichimlik
+                    sifatida ishlatishdan oldin uning sifati laboratoriyada
+                    tekshirilishi kerak. Qurilmaning haqiqiy samaradorligi
+                    tajriba va sinovlar orqali aniqlanadi.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="content-section" id="learn">
+
+            <div class="section-heading">
+                <span class="section-eyebrow">ECO LEARN</span>
+                <h2>Interaktiv ta'lim</h2>
+                <p>
+                    Fanlar bo‘yicha bilimlaringizni testlar
+                    va mashqlar orqali sinab ko‘ring.
+                </p>
+            </div>
+
+            <div class="learn-categories">
+
+                <button class="learn-category active"
+                    data-category="biology" type="button">
+                    <span>🧬</span>
+                    <strong>Biologiya</strong>
+                    <small>25+ savol</small>
+                </button>
+
+                <button class="learn-category"
+                    data-category="chemistry" type="button">
+                    <span>⚗️</span>
+                    <strong>Kimyo</strong>
+                    <small>25+ savol</small>
+                </button>
+
+                <button class="learn-category"
+                    data-category="ecology" type="button">
+                    <span>🌿</span>
+                    <strong>Ekologiya</strong>
+                    <small>25+ savol</small>
+                </button>
+
+                <button class="learn-category"
+                    data-category="environment" type="button">
+                    <span>🌎</span>
+                    <strong>Atrof-muhit</strong>
+                    <small>25+ savol</small>
+                </button>
+
+            </div>
+
+            <div class="learn-content" id="learn-content"></div>
+
+        </section>
+
+        <section class="content-section arena-section" id="arena">
+
+            <div class="section-heading">
+                <span class="section-eyebrow">ECO ARENA</span>
+                <h2>O‘yin va sinovlar</h2>
+                <p>
+                    Ekologik mavzulardagi o‘yinlarda qatnashing
+                    va yangi natijalarga erishing.
+                </p>
+            </div>
+
+            <div class="arena-feature">
+
+                <div class="arena-text">
+                    <span class="arena-tag">ASOSIY O‘YIN</span>
+                    <h3>STORM RESCUE</h3>
+
+                    <p>
+                        Urug‘larni yig‘ing, to‘siqlardan saqlaning
+                        va xavfsiz joyga yetib boring.
+                    </p>
+
+                    <button class="button button-primary"
+                        id="play-storm" type="button">
+                        O‘yinni boshlash →
+                    </button>
+                </div>
+
+                <div class="arena-visual">
+                    <div class="arena-planet">🌳</div>
+                    <span class="arena-particle particle-one">✦</span>
+                    <span class="arena-particle particle-two">✧</span>
+                    <span class="arena-particle particle-three">🌱</span>
+                </div>
+
+            </div>
+
+            <div class="arena-missions" id="arena-missions"></div>
+
+        </section>
+
+        <section class="content-section forest-studio-section" id="forest-studio">
+
+            <div class="section-heading">
+                <span class="section-eyebrow">ECO FOREST STUDIO</span>
+                <h2>O‘z o‘rmoningizni yarating</h2>
+                <p>
+                    Daraxtlar, gullar, ko‘llar va boshqa elementlardan
+                    foydalanib, o‘zingiz istagan tabiat manzarasini chizing.
+                </p>
+            </div>
+
+            <div class="forest-studio">
+
+                <div class="forest-toolbar">
+
+                    <div class="forest-toolbar-group">
+                        <button id="forest-undo" type="button" title="Orqaga">↶</button>
+                        <button id="forest-redo" type="button" title="Oldinga">↷</button>
+                    </div>
+
+                    <div class="forest-toolbar-group">
+                        <button id="forest-clear" type="button">Tozalash</button>
+                        <button id="forest-save" type="button">Saqlash</button>
+                        <button id="forest-export" type="button">PNG yuklab olish ↓</button>
+                    </div>
+
+                </div>
+
+                <div class="forest-editor">
+
+                    <aside class="forest-sidebar forest-elements-panel">
+
+                        <div class="forest-panel-heading">
+                            <span>ELEMENTLAR</span>
+                            <small>Manzarangizni yarating</small>
+                        </div>
+
+                        <div class="forest-element-grid">
+
+                            <button class="forest-element" type="button" data-element="tree">
+                                <span>🌳</span>
+                                <small>Daraxt</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-element="pine">
+                                <span>🌲</span>
+                                <small>Qarag‘ay</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-element="flower">
+                                <span>🌻</span>
+                                <small>Gul</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-element="bush">
+                                <span>🌿</span>
+                                <small>Buta</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-element="mushroom">
+                                <span>🍄</span>
+                                <small>Qo‘ziqorin</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-element="lake">
+                                <span>💧</span>
+                                <small>Suv</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-element="rock">
+                                <span>🪨</span>
+                                <small>Tosh</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-element="house">
+                                <span>🏡</span>
+                                <small>Uy</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-element="sun">
+                                <span>☀️</span>
+                                <small>Quyosh</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-element="cloud">
+                                <span>☁️</span>
+                                <small>Bulut</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-element="bird">
+                                <span>🕊️</span>
+                                <small>Qush</small>
+                            </button>
+
+                        </div>
+
+                        <div class="forest-panel-divider"></div>
+
+                        <div class="forest-panel-heading">
+                            <span>ASBOBLAR</span>
+                        </div>
+
+                        <div class="forest-tools">
+
+                            <button class="forest-element" type="button" data-tool="brush">
+                                <span>🖌️</span>
+                                <small>Chizish</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-tool="eraser">
+                                <span>🧽</span>
+                                <small>O‘chirg‘ich</small>
+                            </button>
+
+                            <button class="forest-element" type="button" data-tool="select">
+                                <span>↖</span>
+                                <small>Tanlash</small>
+                            </button>
+
+                        </div>
+
+                    </aside>
+
+                    <div class="forest-canvas-area">
+
+                        <div class="forest-canvas-topbar">
+                            <span>
+                                <span class="forest-live-dot"></span>
+                                IJOD MAYDONI
+                            </span>
+                            <span id="forest-object-count">0 ta element</span>
+                        </div>
+
+                        <div class="forest-canvas-wrap">
+
+                            <canvas id="forest-canvas" width="1000" height="600"></canvas>
+
+                            <div class="forest-empty-hint" id="forest-empty-hint">
+                                <span>🌱</span>
+                                <strong>O‘rmoningizni shu yerdan boshlang</strong>
+                                <small>Chap tomondan element tanlang va maydonga joylashtiring.</small>
+                            </div>
+
+                        </div>
+
+                        <div class="forest-canvas-footer">
+                            <span>Elementni joylashtirish uchun maydonni bosing.</span>
+                            <span>O‘z manzarangizni yarating.</span>
+                        </div>
+
+                    </div>
+
+                    <aside class="forest-sidebar forest-settings-panel">
+
+                        <div class="forest-panel-heading">
+                            <span>SOZLAMALAR</span>
+                            <small>Element ko‘rinishini o‘zgartiring</small>
+                        </div>
+
+                        <label class="forest-setting-label">Rang</label>
+
+                        <div class="forest-color-palette">
+                            <button class="forest-color active" type="button" data-color="#315C3B" style="--swatch:#315C3B" aria-label="Yashil"></button>
+                            <button class="forest-color" type="button" data-color="#78945A" style="--swatch:#78945A" aria-label="Zaytun"></button>
+                            <button class="forest-color" type="button" data-color="#B5B88A" style="--swatch:#B5B88A" aria-label="Och zaytun"></button>
+                            <button class="forest-color" type="button" data-color="#8BB9A1" style="--swatch:#8BB9A1" aria-label="Yumshoq yashil"></button>
+                            <button class="forest-color" type="button" data-color="#78AFC0" style="--swatch:#78AFC0" aria-label="Moviy"></button>
+                            <button class="forest-color" type="button" data-color="#D5B77A" style="--swatch:#D5B77A" aria-label="Sariq"></button>
+                            <button class="forest-color" type="button" data-color="#D98C79" style="--swatch:#D98C79" aria-label="Pushti"></button>
+                            <button class="forest-color" type="button" data-color="#E8E8D8" style="--swatch:#E8E8D8" aria-label="Oq"></button>
+                        </div>
+
+                        <div class="forest-panel-divider"></div>
+
+                        <label class="forest-setting-label" for="forest-size">
+                            O‘lcham
+                            <strong id="forest-size-value">50</strong>
+                        </label>
+
+                        <input type="range" id="forest-size"
+                            min="20" max="120" value="50">
+
+                        <div class="forest-panel-divider"></div>
+
+                        <label class="forest-setting-label" for="forest-name">
+                            O‘rmon nomi
+                        </label>
+
+                        <input type="text" id="forest-name"
+                            maxlength="30" placeholder="Mening o‘rmonim">
+
+                        <div class="forest-selection-info" id="forest-selection-info">
+                            Element tanlanmagan.
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="donation-section" id="donation">
+
+            <div class="donation-card">
+
+                <span class="section-eyebrow">LOYIHANI QO‘LLAB-QUVVATLASH</span>
+
+                <h2>Ekologik ta'limni rivojlantirish</h2>
+
+                <p>
+                    ECO TARG‘IBOT loyihasining rivojlanishiga
+                    hissa qo‘shish imkoniyati.
+                </p>
+
+                <div class="donation-placeholder">
+                    <span>ECO SUPPORT</span>
+                    <div class="donation-chip"></div>
+                    <strong>XXXX XXXX XXXX XXXX</strong>
+                    <small>ECO TARG‘IBOT</small>
+                </div>
+
+                <span class="donation-note">
+                    Xayriya tizimi hali ishga tushirilmagan.
+                </span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="#home" class="brand">
+                    <span class="brand-icon">✳</span>
+                    <span class="brand-name">ECO<span>TARG‘IBOT</span></span>
+                </a>
+
+                <p>
+                    Ekologik bilim va amaliy harakatlar uchun
+                    yaratilgan ta'lim platformasi.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Platforma</h4>
+                <a href="#impact">Eco Impact</a>
+                <a href="#quests">EcoQuest</a>
+                <a href="#aral">Orol dengizi</a>
+                <a href="#eco-machine">Eco Machine</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Bo‘limlar</h4>
+                <a href="#learn">EcoLearn</a>
+                <a href="#arena">Eco Arena</a>
+                <a href="#forest-studio">Forest Studio</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Ijtimoiy tarmoqlar</h4>
+                <a href="https://t.me/Hakimovaa_K" target="_blank" rel="noopener noreferrer">
+                    Telegram ↗
+                </a>
+                <a href="https://github.com/Kumush12" target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 ECO TARG‘IBOT</span>
+            <span>Tabiat uchun kurash.</span>
+            <a href="#home" class="back-to-top">Yuqoriga ↑</a>
+        </div>
+
+    </footer>
+
+    <div class="modal" id="impact-modal" aria-hidden="true">
+        <div class="modal-card">
+            <button class="modal-close" type="button"
+                data-close="impact-modal">✕</button>
+            <div id="impact-quiz"></div>
+        </div>
+    </div>
+
+    <div class="modal game-modal" id="storm-modal" aria-hidden="true">
+
+        <div class="game-window">
+
+            <div class="game-header">
+                <div>
+                    <span class="section-eyebrow">ECO ARENA</span>
+                    <h2>STORM RESCUE</h2>
+                </div>
+
+                <button class="modal-close" type="button"
+                    data-close="storm-modal">✕</button>
+            </div>
+
+            <div class="game-stats">
+                <span>🌱 Urug‘lar: <strong id="game-seeds">0</strong></span>
+                <span>❤️ Jonlar: <strong id="game-lives">3</strong></span>
+                <span>🏁 Masofa: <strong id="game-distance">0</strong></span>
+            </div>
+
+            <div class="game-canvas-container">
+
+                <canvas id="storm-canvas"></canvas>
+
+                <div class="game-overlay" id="game-overlay">
+                    <h3>STORM RESCUE</h3>
+                    <p>
+                        Urug‘larni yig‘ing, to‘siqlardan saqlaning
+                        va boshpanaga yetib boring.
+                    </p>
+
+                    <button class="button button-primary"
+                        id="game-start" type="button">
+                        O‘yinni boshlash
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="game-controls">
+                <button id="game-left" type="button">←</button>
+                <button id="game-jump" type="button">↑</button>
+                <button id="game-right" type="button">→</button>
+            </div>
+
+            <p class="game-hint">
+                Kompyuter: ← / → yoki A / D, sakrash uchun Space.
+                Telefon: ekrandagi tugmalardan foydalaning.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="modal" id="profile-modal" aria-hidden="true">
+
+        <div class="modal-card">
+
+            <button class="modal-close" type="button"
+                data-close="profile-modal">✕</button>
+
+            <h2>Profil</h2>
+
+            <label for="profile-name">Ismingiz</label>
+
+            <input id="profile-name" type="text"
+                maxlength="25" placeholder="Ismingizni kiriting">
+
+            <button class="button button-primary"
+                id="save-profile" type="button">
+                Saqlash
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="toast-container" id="toast-container"
+        aria-live="polite"></div>
+
+    <script src="JS/translations.js" defer></script>
+    <script src="JS/background.js" defer></script>
+    <script src="JS/animations.js" defer></script>
+    <script src="JS/main.js" defer></script>
+    <script src="JS/impact.js" defer></script>
+    <script src="JS/quests.js" defer></script>
+    <script src="JS/aral.js" defer></script>
+    <script src="JS/learn.js" defer></script>
+    <script src="JS/games.js" defer></script>
+    <script src="JS/profile.js" defer></script>
+    <script src="JS/forest.js" defer></script>
+
+</body>
+</html>

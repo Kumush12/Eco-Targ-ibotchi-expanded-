@@ -1,0 +1,311 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+::selection {
+    background: rgba(145,169,138,.35);
+    color: #E8E8D8;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(28px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+@keyframes softPulse {
+    0%, 100% { box-shadow: 0 0 15px rgba(145,169,138,.08); }
+    50% { box-shadow: 0 0 30px rgba(145,169,138,.22); }
+}
+
+@keyframes glow {
+    0%, 100% { filter: drop-shadow(0 0 5px rgba(181,184,138,.2)); }
+    50% { filter: drop-shadow(0 0 15px rgba(181,184,138,.65)); }
+}
+
+@keyframes rotateSlow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% center; }
+    100% { background-position: 200% center; }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-24px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+    from { opacity: 0; transform: scale(.92); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes progressFill {
+    from { width: 0; }
+    to { width: var(--progress-width,100%); }
+}
+
+@keyframes orbit {
+    from { transform: rotate(0deg) translateX(8px) rotate(0deg); }
+    to { transform: rotate(360deg) translateX(8px) rotate(-360deg); }
+}
+
+@keyframes buttonGlow {
+    0%, 100% { box-shadow: 0 5px 18px rgba(181,184,138,.12); }
+    50% { box-shadow: 0 7px 28px rgba(181,184,138,.3), 0 0 14px rgba(181,184,138,.13); }
+}
+
+@keyframes buttonShine {
+    0% { left: -120%; }
+    45%, 100% { left: 140%; }
+}
+
+@keyframes buttonFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-2px); }
+}
+
+@keyframes ripple {
+    from { transform: scale(0); opacity: .45; }
+    to { transform: scale(3); opacity: 0; }
+}
+
+@keyframes borderGlow {
+    0%, 100% { border-color: rgba(181,184,138,.2); }
+    50% { border-color: rgba(181,184,138,.65); }
+}
+
+@keyframes iconBounce {
+    0%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-5px); }
+    70% { transform: translateY(1px); }
+}
+
+.hero-content {
+    animation: fadeUp 1s ease both;
+}
+
+.hero-visual {
+    animation: fadeIn 1.4s ease both;
+}
+
+.hero-earth {
+    animation: float 7s ease-in-out infinite;
+}
+
+.hero-card {
+    animation: float 6s ease-in-out infinite;
+}
+
+.hero-card:nth-child(2) {
+    animation-delay: 1.2s;
+}
+
+.hero-card:nth-child(3) {
+    animation-delay: 2.1s;
+}
+
+.logo-icon {
+    animation: glow 4s ease-in-out infinite;
+}
+
+.logo-text span {
+    background: linear-gradient(100deg,#91A98A 20%,#B5B88A 45%,#91A98A 70%);
+    background-size: 200% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 7s linear infinite;
+}
+
+.section-heading {
+    animation: fadeUp .8s ease both;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.quest-card,
+.impact-result,
+.aral-fact-card,
+.learn-question,
+.achievement-item,
+.arena-mission {
+    transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+
+.quest-card:hover,
+.impact-result:hover,
+.aral-fact-card:hover,
+.learn-question:hover,
+.achievement-item:hover,
+.arena-mission:hover {
+    transform: translateY(-5px);
+    border-color: rgba(181,184,138,.35);
+    box-shadow: 0 15px 35px rgba(0,0,0,.18);
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    position: relative;
+    isolation: isolate;
+    transition: transform .25s cubic-bezier(.2,.8,.2,1),
+                background .3s ease,
+                border-color .3s ease,
+                box-shadow .3s ease,
+                filter .3s ease;
+}
+
+button:not(:disabled):hover {
+    filter: brightness(1.08);
+}
+
+button:not(:disabled):active {
+    transform: scale(.95);
+}
+
+.primary-button,
+#game-start,
+#play-storm,
+#start-impact,
+#save-profile {
+    animation: buttonGlow 4s ease-in-out infinite;
+}
+
+.primary-button::before,
+#game-start::before,
+#play-storm::before,
+#start-impact::before,
+#save-profile::before,
+.quest-complete-button::before,
+.learn-next-button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 65%;
+    height: 100%;
+    pointer-events: none;
+    background: linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);
+    transform: skewX(-20deg);
+}
+
+.primary-button:hover::before,
+#game-start:hover::before,
+#play-storm:hover::before,
+#start-impact:hover::before,
+#save-profile:hover::before,
+.quest-complete-button:hover::before,
+.learn-next-button:hover::before {
+    animation: buttonShine .8s ease;
+}
+
+.secondary-button:hover {
+    box-shadow: 0 0 24px rgba(145,169,138,.18);
+}
+
+.learn-option:hover:not(:disabled),
+.impact-option:hover {
+    transform: translateX(4px);
+}
+
+.quest-complete-button:hover,
+.learn-next-button:hover {
+    animation: buttonGlow 1.8s ease-in-out infinite;
+}
+
+#game-left:hover,
+#game-right:hover,
+#game-jump:hover {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 0 22px rgba(181,184,138,.25);
+}
+
+#game-left:active,
+#game-right:active,
+#game-jump:active {
+    transform: scale(.91);
+}
+
+.progress-bar-fill {
+    animation: progressFill 1s ease both;
+}
+
+.impact-modal,
+.profile-modal,
+.storm-modal {
+    animation: fadeIn .25s ease both;
+}
+
+.modal-content {
+    animation: scaleIn .3s ease both;
+}
+
+.toast {
+    animation: slideIn .3s ease both;
+}
+
+#globe {
+    animation: softPulse 6s ease-in-out infinite;
+}
+
+.aral-image-container img {
+    transition: transform .7s ease;
+}
+
+.aral-image-container:hover img {
+    transform: scale(1.035);
+}
+
+.achievement-icon {
+    animation: softPulse 5s ease-in-out infinite;
+}
+
+.donation-card {
+    animation: softPulse 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
