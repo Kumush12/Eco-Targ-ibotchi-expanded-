@@ -222,19 +222,24 @@ section {
     align-items: center;
     gap: 12px;
 }
-
 .profile-button {
     display: flex;
     align-items: center;
-    gap: 9px;
-    padding: 9px 14px;
+    gap: 10px;
+    padding: 10px 16px;
     color: var(--text);
-    background: rgba(181,184,138,.08);
+    background: rgba(181, 184, 138, 0.1);
     border: 1px solid var(--border);
-    border-radius: 30px;
-    font-size: 12px;
-    font-weight: 600;
-    transition: var(--transition);
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.profile-button:hover {
+    background: rgba(181, 184, 138, 0.18);
+    border-color: rgba(181, 184, 138, 0.4);
 }
 
 .profile-button:hover {
